@@ -1,0 +1,7 @@
+# Development dependencies for menubar-daysfrom
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Main application dependencies
+rumps>=0.4.0
+pyobjc-framework-Cocoa>=11.1
